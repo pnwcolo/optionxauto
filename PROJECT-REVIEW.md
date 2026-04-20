@@ -129,6 +129,6 @@ No TypeScript unless you want it — plain JSX keeps the migration minimal.
 - **Service area:** Snohomish County, WA — Snohomish, Monroe, Lake Stevens, Everett, Marysville, Granite Falls
 - **Hours:** By appointment
 - **Facebook:** https://www.facebook.com/profile.php?id=61570070305459
-- **Placeholder production URL:** https://optionxauto.com/ (update when domain is confirmed)
+- **Live URL:** https://optionxauto.netlify.app/ (swap for a custom domain later if/when you register one)
 - **Stack:** React 18 via unpkg CDN + Babel standalone (no build step)
 - **Brand accent color:** #D64242
