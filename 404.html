@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page not found — Option X Auto</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0E1116;
+      --bone: #F5F2EC;
+      --accent: #D64242;
+      --muted: #5b6472;
+      --line: rgba(14,17,22,0.12);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--bone);
+      color: var(--ink);
+      font-family: "Inter Tight", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+    }
+    main { max-width: 520px; text-align: center; }
+    .eyebrow {
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 6px 14px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h1 {
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      margin: 28px 0 18px;
+    }
+    p {
+      font-size: 17px;
+      color: var(--muted);
+      margin: 0 0 32px;
+      max-width: 44ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: var(--bone);
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform 120ms ease;
+    }
+    a.btn:hover { transform: translateY(-1px); }
+    .meta {
+      margin-top: 48px;
+      font-family: "JetBrains Mono", ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow"><span class="dot"></span>Option X Auto · 404</span>
+    <h1>Page not found.</h1>
+    <p>That link didn't land anywhere. The rest of the shop is still here — head back to the home page and try again.</p>
+    <a class="btn" href="/">Back to home</a>
+    <div class="meta">Snohomish Co., WA</div>
+  </main>
+</body>
+</html>
